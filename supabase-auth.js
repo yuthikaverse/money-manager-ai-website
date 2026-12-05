@@ -4,7 +4,7 @@
  */
 (() => {
   const SUPABASE_URL = "https://hrypfdvpauswlrknidiv.supabase.co";
-  const SUPABASE_PUBLISHABLE_KEY = "YOUR_EXISTING_PUBLISHABLE_KEY";
+  const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_HMXaJS85qLqgJh02RTUUWA_PFZsSZA6";
 
   const WEBSITE_URL =
     "https://yuthikaverse.github.io/money-manager-ai-website/";
