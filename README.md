@@ -1,39 +1,21 @@
-# Money Manager AI — Pre-launch marketing website
+# Money Manager AI — working browser prototype
 
-A responsive, static marketing landing page for the Money Manager AI product concept.
+## Publish on GitHub Pages
+1. Extract this ZIP on your computer.
+2. Open your GitHub repository `money-manager-ai-website`.
+3. Upload **index.html**, **styles.css**, and **app.js** to the repository root.
+4. If GitHub asks, choose **Commit directly to the main branch**.
+5. Wait a few minutes, then hard-refresh the Pages website (Ctrl+F5).
 
-## Run locally
+## What works
+- Overview totals update from transactions.
+- Add and delete income/expense transactions.
+- Budget categories and limits; progress updates from expenses.
+- Savings goals and contributions.
+- Sample loan and credit-card views.
+- Transaction and summary CSV downloads.
+- Currency display selector (display conversion is not performed).
+- Monthly ₹99 and annual ₹699 plan display.
 
-Open `index.html` in a browser, or run a local server:
-
-```bash
-python -m http.server 8000
-```
-
-Then visit `http://localhost:8000`.
-
-## Publish for free (static website)
-
-One simple route is GitHub Pages:
-
-1. Create/sign in to a GitHub account.
-2. Create a new public repository, for example `money-manager-ai-website`.
-3. Upload `index.html`, `styles.css`, and `script.js` to the repository root.
-4. Open repository Settings → Pages.
-5. Select deploy from the `main` branch and `/ (root)`, then save.
-6. Wait for GitHub Pages to provide the public URL.
-
-GitHub Pages availability and terms can change; check current account/repository eligibility. A custom domain is optional and may cost money.
-
-## Before public promotion
-
-- Replace any placeholder brand/contact details with your verified business contact information.
-- Connect the early-access form to a real form provider or backend. The current form does **not** transmit or store registrations; it only copies the entered details locally when clipboard access is available.
-- Remove or revise proposed pricing if it is not final. Current prices are clearly marked indicative.
-- Do not add a live checkout until authentication, subscription records, server-side payment verification/webhooks, refunds/cancellation, tax and legal requirements are implemented.
-- Do not collect bank credentials or sensitive financial data on this static page.
-- The dashboard artwork and numbers are illustrative demo content, not live customer data.
-
-## Scope
-
-This is a marketing website, not the actual personal-finance application. It has no user accounts, database, live AI, bank integrations, payment checkout, or working subscription system. It is safe to use as a pre-launch product page after you connect a genuine contact/lead form and review your business/legal information.
+## Important limitations
+This is a front-end demo. Data is saved in the current browser using localStorage, not in a secure cloud database. There is no real user account, admin console, bank connection, AI service, or payment processing. Do not collect real customers' financial data or payments until those systems are built and security-tested.
