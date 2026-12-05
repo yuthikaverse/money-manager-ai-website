@@ -4,9 +4,8 @@
  * The publishable/anon key is designed for browser use. NEVER put a service_role key here.
  */
 (() => {
-  const SUPABASE_URL = "PASTE_YOUR_SUPABASE_PROJECT_URL_HERE";
-  const SUPABASE_PUBLISHABLE_KEY = "PASTE_YOUR_SUPABASE_PUBLISHABLE_OR_ANON_KEY_HERE";
-
+  const SUPABASE_URL = "https://hrypfdvpauswlrknidiv.supabase.co";
+  const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_HMXaJS85qLqgJh02RTUUWA_PFZsSZA6";
   const authScreen = document.getElementById("authScreen");
   const appShell = document.getElementById("appShell");
   const emailForm = document.getElementById("emailForm");
